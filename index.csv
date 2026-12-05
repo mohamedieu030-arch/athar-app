@@ -1,0 +1,9 @@
+﻿collection,file,records,recycle_bin_file,recycle_bin_records
+fajr_log,data/fajr_log.json,2,,0
+fajr_race,data/fajr_race.json,1,,0
+likes,data/likes.json,1,,0
+posts,data/posts.json,2,,0
+profile,data/profile.json,14,,0
+resume,data/resume.json,4,,0
+scores,data/scores.json,1,,0
+werd,data/werd.json,1,,0
