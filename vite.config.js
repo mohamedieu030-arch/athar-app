@@ -245,7 +245,11 @@ function reactHooksAutoImport() {
       }
 
       // No react import at all — add one
-      return { code: `import { ${missing.join(', ')} } from 'react';\n` + code, map: null }
+      return { code: `import { ${missing.join(', ') } from 'react';\n` + code, map: null       return { code: `import { ${missing.join(', ')} } from 'react';\n` + code, map: null };
+    }
+  }
+],
+
     
   
 
@@ -257,7 +261,7 @@ function reactHooksAutoImport() {
   },
   worker: {
     plugins: () => [stayInsideApp()],
-  },
+  
   base: process.env.VITE_BASE || '/athar-app/',
 
   cacheDir: './.vite',
