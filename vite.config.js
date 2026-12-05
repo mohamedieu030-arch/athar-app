@@ -246,10 +246,10 @@ function reactHooksAutoImport() {
 
       // No react import at all — add one
       return { code: `import { ${missing.join(', ')} } from 'react';\n` + code, map: null }
-    },
-  }
-}
-})
+    
+  
+
+
 
   
   build: {
