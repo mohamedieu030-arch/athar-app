@@ -249,16 +249,17 @@ function reactHooksAutoImport() {
     },
   }
 }
+})
 
-export default defineConfig({
-  plugins: [stayInsideApp(), reactHooksAutoImport(), lucideSafeImport(), react()],
+  
   build: {
     assetsInlineLimit: assetInsideApp,
   },
   worker: {
     plugins: () => [stayInsideApp()],
   },
-  base: process.env.VITE_BASE || '/',
+  base: process.env.VITE_BASE || '/athar-app/',
+
   cacheDir: './.vite',
   resolve: {
     preserveSymlinks: true,
